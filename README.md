@@ -93,12 +93,6 @@ With a strong academic foundation and a passion for continuous learning, I striv
   <img src="https://komarev.com/ghpvc/?username=riyakansal04&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
 </p>
 
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://gitshine.com/card/riyakansal04?theme=tokyonight" alt="Contribution Activity" width="95%" />
-</p>
-
 
 ---
 
