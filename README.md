@@ -1,13 +1,29 @@
 # Hi there 👋, I'm Riya Kansal  
 
-🎓 **Software Engineer | AI & ML Enthusiast | Flutter Developer**  
+🎓 **Associate Software Engineer @ Nagarro | AI Engineer | Agentic AI & LLM Systems**
 
-I’m passionate about building **intelligent, end-to-end systems** that solve real-world problems using **Artificial Intelligence, Machine Learning, and Mobile App Development**.  
-My work spans **research-driven projects, applied deep learning systems, and full-stack AI applications**, with a strong focus on impact, scalability, and usability.
+🏅 **B.Tech CSE (AI & ML) Graduate | Bronze Medalist | 3rd Rank in Academics | Class of 2026**
 
+I’m an AI Engineer passionate about building **intelligent, scalable, and autonomous systems** that solve real-world problems. Currently working at **Nagarro**, I focus on developing AI-driven solutions using Generative AI, Large Language Models, and agentic architectures.
+
+My work and interests span **Agentic AI, Multi-Agent Systems, LLM Engineering, AI Orchestration, Context Engineering, RAG, MCP, Cybersecurity, Machine Learning, and Data Engineering**. I enjoy transforming complex ideas into practical applications through intelligent automation, tool integration, and scalable backend systems.
+
+I’m particularly fascinated by the evolution of AI from simple conversational applications to **autonomous, tool-using systems** capable of reasoning, coordinating tasks, interacting with external services, and supporting real-world decision-making.
+
+With a strong academic foundation and a passion for continuous learning, I strive to bridge the gap between emerging AI research and real-world engineering.
+
+**Building intelligent systems. Exploring emerging technologies. Turning ideas into impact.** 🚀
 
 ---
 ## 🛠️ Personal Projects
+
+- [**ThreatForge – Agentic AI-Powered Security Intelligence Platform**](https://github.com/riyakansal04/Threatforge):  
+  Architected an AI-driven security intelligence platform integrating agentic workflows, multi-agent orchestration, and intelligent security analysis to streamline            vulnerability assessment, threat modeling, risk prioritization, and remediation tracking.  
+  `[Agentic AI, Multi-Agent Systems, LLM Orchestration, OpenAI Codex Security, Daybreak, MCP, PostgreSQL, Application Security]`
+
+- [**VoltCart – Agentic AI-Powered Multi-Agent Customer Support System**](https://github.com/riyakansal04/VoltCart):  
+  Architected a centrally orchestrated AI-powered customer support platform featuring six specialized agents for intelligent request handling, order tracking, returns,        refunds, warranty assessment, and human escalation. Implemented policy-based decision-making, specialist bidding, voice interactions, customer consent workflows, and        application-level authorization to ensure secure and reliable execution of customer support actions.  
+  `[Agentic AI, Multi-Agent Systems, OpenAI Responses API, LLM Orchestration, Policy Retrieval, Voice AI, Whisper, Text-to-Speech, Application Security, Human-in-the-Loop]`
 
 - [**Terminal Heat Stress on Wheat**](https://github.com/riyakansal04/terminal-heat-stress):  
   Analyzed wheat heat stress using NDVI data with ML models (LSTM, CNN-LSTM, SVM, RF).  
@@ -57,11 +73,31 @@ My work spans **research-driven projects, applied deep learning systems, and ful
 
 ---
 
-## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=riyakansal04&show_icons=true&count_private=true&theme=tokyonight)
+## 📊 GitHub Statistics
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=riyakansal04&layout=compact&theme=tokyonight)
+<p align="center">
+  <img src="https://gitshine.com/card/riyakansal04?theme=tokyonight" alt="GitHub Profile Statistics" width="95%" />
+</p>
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=riyakansal04&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" height="180" />
+  <img src="https://streak-stats.demolab.com?user=riyakansal04&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="180" />
+</p>
+
+## 🏆 GitHub Achievements
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/riyakansal04?label=Followers&style=for-the-badge&logo=github&color=blue" />
+  <img src="https://img.shields.io/github/stars/riyakansal04?label=Total%20Stars&style=for-the-badge&logo=github&color=yellow" />
+  <img src="https://komarev.com/ghpvc/?username=riyakansal04&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
+</p>
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://gitshine.com/card/riyakansal04?theme=tokyonight" alt="Contribution Activity" width="95%" />
+</p>
 
 
 ---
